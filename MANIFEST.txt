@@ -1,0 +1,15 @@
+Source Unity version: 2022.3.62f3
+Metadata version: 31.1
+Training prefabs: 24
+Training prefab meta files: 24
+Localization key: SETTINGS_TRAINING_EXTRA_2
+Serialized field: TrainingSettings.Extra2Route
+
+SHA256 ssrandomkzn.data: CDA4233DE1F993D65F6CE4511E56962A73957F2B0DEA75AFE693191C196E45F1
+SHA256 ssrandomkzn.wasm: AA4EB7FD8DB86C69D39F36BDBDA87E5337DC235629E4E6753E67149FEB8353F3
+SHA256 ssrandomkzn.framework.js: 63D744FA04D05B487917AF4EA44B6EFA477B15839A76906723A5D6163328360E
+SHA256 recovered Assembly-CSharp.dll: DAC43D86126DD73195A14A333320A0731C3B1B05852F757A6975B74355E25E3A
+
+Original files preserved: yes
+Direct IPA compatibility: no
+Required target pipeline: Unity 2022.3.62f3 -> iOS AssetBundle or complete iOS rebuild -> code signing
