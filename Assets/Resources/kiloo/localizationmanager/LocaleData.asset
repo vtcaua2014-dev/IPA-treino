@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 460131135, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name: LocaleData
+  m_EditorClassIdentifier:
+  _locales:
+  - nativeName: English
+    isEnabled: 1
+    language: en
+    region: US
+    extraRegions: []
+  - nativeName: Português (Brasil)
+    isEnabled: 1
+    language: pt
+    region: BR
+    extraRegions: []
+  - nativeName: Español (Latinoamérica)
+    isEnabled: 1
+    language: es
+    region: MX
+    extraRegions:
+    - AR
+    - BO
+    - CL
+    - CO
+    - CR
+    - CU
+    - DO
+    - EC
+    - SV
+    - GT
+    - HN
+    - NI
+    - PA
+    - PY
+    - PE
+    - PR
+    - US
+    - UY
+    - VE
+    - 419
+  - nativeName: Français
+    isEnabled: 1
+    language: fr
+    region: FR
+    extraRegions:
+    - BE
+    - CA
+    - CH
+    - LU
+    - MC
+  - nativeName: 简体中文
+    isEnabled: 1
+    language: zh
+    region: CN
+    extraRegions:
+    - SG

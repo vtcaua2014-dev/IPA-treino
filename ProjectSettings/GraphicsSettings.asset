@@ -1,0 +1,205 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!30 &1
+GraphicsSettings:
+  serializedVersion: 15
+  m_ObjectHideFlags: 0
+  m_Deferred:
+    m_Mode: 1
+    m_Shader: {fileID: 69, guid: 0000000000000000f000000000000000, type: 0}
+  m_DeferredReflections:
+    m_Mode: 1
+    m_Shader: {fileID: 74, guid: 0000000000000000f000000000000000, type: 0}
+  m_ScreenSpaceShadows:
+    m_Mode: 1
+    m_Shader: {fileID: 64, guid: 0000000000000000f000000000000000, type: 0}
+  m_DepthNormals:
+    m_Mode: 1
+    m_Shader: {fileID: 62, guid: 0000000000000000f000000000000000, type: 0}
+  m_MotionVectors:
+    m_Mode: 1
+    m_Shader: {fileID: 75, guid: 0000000000000000f000000000000000, type: 0}
+  m_LightHalo:
+    m_Mode: 1
+    m_Shader: {fileID: 105, guid: 0000000000000000f000000000000000, type: 0}
+  m_LensFlare:
+    m_Mode: 1
+    m_Shader: {fileID: 102, guid: 0000000000000000f000000000000000, type: 0}
+  m_VideoShadersIncludeMode: 2
+  m_AlwaysIncludedShaders:
+  - {fileID: 7, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 15104, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 15105, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 15106, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 10770, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 10782, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 4800000, guid: 4442f9921967c954b8ddc7555c28431f, type: 3}
+  - {fileID: 16000, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 17000, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 16002, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 19, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 65, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 66, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 67, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 109, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 110, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 107, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 9000, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 9001, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 9002, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 9003, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 9004, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 68, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 10757, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 15309, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 15308, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 4800000, guid: 4c2af46e3cbf9eb428f6b59ba96f238c, type: 3}
+  - {fileID: 4800000, guid: 31594088cb5aa094894fb1ac1a476350, type: 3}
+  - {fileID: 4800000, guid: 1f238f86811472d4f8c7a7a234691552, type: 3}
+  - {fileID: 0}
+  - {fileID: 4800000, guid: 257fee57493512641a0cf36435335e58, type: 3}
+  - {fileID: 4800000, guid: eca7e5552592f034b92c65c1a18b123b, type: 3}
+  - {fileID: 4800000, guid: 8a1cfb47e1855f740aad186ff7156c35, type: 3}
+  - {fileID: 4800000, guid: a861f97b2fd94b947b8081583248fbc3, type: 3}
+  - {fileID: 4800000, guid: ff22142317a548c45a83badca4c101bf, type: 3}
+  - {fileID: 4800000, guid: c0dd58f73f4a03a45a48cf9d4854629c, type: 3}
+  - {fileID: 4800000, guid: 27aea6c20d4fc1c4299848babdb482a5, type: 3}
+  - {fileID: 4800000, guid: 0473a316bd133b34fa73e306dcb34704, type: 3}
+  - {fileID: 4800000, guid: 7ac71c15380ce3d40a9ead76c2bc8661, type: 3}
+  - {fileID: 4800000, guid: c347a304bc21adc4bb0977d749631057, type: 3}
+  - {fileID: 4800000, guid: 34ac73339f09e774787c8f49ebde036c, type: 3}
+  - {fileID: 4800000, guid: 171e4538fc550344e819112cffd564bb, type: 3}
+  - {fileID: 0}
+  - {fileID: 4800000, guid: 638e32b56c7d5724ca2157947c4c67ce, type: 3}
+  - {fileID: 4800000, guid: 5169dee1611390541a949c768731bde3, type: 3}
+  - {fileID: 4800000, guid: 19203b3e822b4a64e928b74933f1ed4e, type: 3}
+  - {fileID: 4800000, guid: 845d95327e81f404fa68e20ee6b48277, type: 3}
+  - {fileID: 4800000, guid: e21b2ba45aab7a441a427fc3309fa7b5, type: 3}
+  - {fileID: 4800000, guid: 0f3fdfe8f74618345ba7e43bd0fa7037, type: 3}
+  - {fileID: 4800000, guid: cd5bae4f51f62b845ac6c9f1478b045e, type: 3}
+  - {fileID: 4800000, guid: 94ad0be5a556a8541956328fde6fa42c, type: 3}
+  - {fileID: 4800000, guid: defa2770e6d6e8640a243d2cdc07b385, type: 3}
+  - {fileID: 4800000, guid: b0b21f0a3e78bbc4db6bddb738a83296, type: 3}
+  - {fileID: 4800000, guid: 75b1b21ec2be4d9498616f16e0631747, type: 3}
+  - {fileID: 4800000, guid: f290cb4b7460b2843b0bf4afa33e5525, type: 3}
+  - {fileID: 4800000, guid: d6fc0cd3406c7d84ab253b59ecbbc5ef, type: 3}
+  - {fileID: 4800000, guid: d12f41bef09aaf646a22aac4ca200971, type: 3}
+  - {fileID: 4800000, guid: 8f19d6afcb4d9bd429bb6c0453078386, type: 3}
+  - {fileID: 4800000, guid: 0beadbb3347b619458f96ab3e9bd91ce, type: 3}
+  - {fileID: 4800000, guid: 01779c5290bdff347957d4ab4d81c6c7, type: 3}
+  - {fileID: 4800000, guid: b656f4026d3d00041857f4517f549436, type: 3}
+  - {fileID: 4800000, guid: fc98703bf8d21d34a9f0313ec766ad7d, type: 3}
+  - {fileID: 4800000, guid: c60c6b5c4e5bd204eacdeb6ec4285875, type: 3}
+  - {fileID: 4800000, guid: d1c75c85bd1edfb4da687350f349f708, type: 3}
+  - {fileID: 0}
+  - {fileID: 4800000, guid: b6145c08c2c2b724584aa696186d0039, type: 3}
+  - {fileID: 19, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 65, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 66, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 67, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 109, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 110, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 107, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 111, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 9000, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 9001, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 9002, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 9003, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 9004, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 9007, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 9100, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 9102, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 9101, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 68, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 10757, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 15309, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 15308, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 19011, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 15304, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 15312, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 113, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 16000, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 17000, guid: 0000000000000000f000000000000000, type: 0}
+  m_PreloadedShaders:
+  - {fileID: 20000000, guid: fa40743676fee4d42bd2083b69eee1be, type: 2}
+  m_PreloadShadersBatchTimeLimit: -1
+  m_SpritesDefaultMaterial: {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_CustomRenderPipeline: {fileID: 0}
+  m_TransparencySortMode: 0
+  m_TransparencySortAxis: {x: 0, y: 0, z: 1}
+  m_DefaultRenderingPath: 1
+  m_DefaultMobileRenderingPath: 1
+  m_TierSettings:
+  - serializedVersion: 5
+    m_BuildTarget: 13
+    m_Tier: 0
+    m_Settings:
+      standardShaderQuality: 2
+      renderingPath: 1
+      hdrMode: 1
+      realtimeGICPUUsage: 25
+      useReflectionProbeBoxProjection: 1
+      useReflectionProbeBlending: 1
+      useHDR: 1
+      useDetailNormalMap: 1
+      useCascadedShadowMaps: 1
+      prefer32BitShadowMaps: 0
+      enableLPPV: 1
+      useDitherMaskForAlphaBlendedShadows: 1
+    m_Automatic: 0
+  - serializedVersion: 5
+    m_BuildTarget: 13
+    m_Tier: 1
+    m_Settings:
+      standardShaderQuality: 2
+      renderingPath: 1
+      hdrMode: 1
+      realtimeGICPUUsage: 25
+      useReflectionProbeBoxProjection: 1
+      useReflectionProbeBlending: 1
+      useHDR: 1
+      useDetailNormalMap: 1
+      useCascadedShadowMaps: 1
+      prefer32BitShadowMaps: 0
+      enableLPPV: 1
+      useDitherMaskForAlphaBlendedShadows: 1
+    m_Automatic: 0
+  - serializedVersion: 5
+    m_BuildTarget: 13
+    m_Tier: 2
+    m_Settings:
+      standardShaderQuality: 2
+      renderingPath: 1
+      hdrMode: 1
+      realtimeGICPUUsage: 25
+      useReflectionProbeBoxProjection: 1
+      useReflectionProbeBlending: 1
+      useHDR: 1
+      useDetailNormalMap: 1
+      useCascadedShadowMaps: 1
+      prefer32BitShadowMaps: 0
+      enableLPPV: 1
+      useDitherMaskForAlphaBlendedShadows: 1
+    m_Automatic: 0
+  m_LightmapStripping: 0
+  m_FogStripping: 0
+  m_InstancingStripping: 0
+  m_BrgStripping: 0
+  m_LightmapKeepPlain: 1
+  m_LightmapKeepDirCombined: 1
+  m_LightmapKeepDynamicPlain: 1
+  m_LightmapKeepDynamicDirCombined: 1
+  m_LightmapKeepShadowMask: 1
+  m_LightmapKeepSubtractive: 1
+  m_FogKeepLinear: 1
+  m_FogKeepExp: 1
+  m_FogKeepExp2: 1
+  m_AlbedoSwatchInfos: []
+  m_LightsUseLinearIntensity: 0
+  m_LightsUseColorTemperature: 0
+  m_DefaultRenderingLayerMask: 1
+  m_LogWhenShaderIsCompiled: 0
+  m_SRPDefaultSettings: {}
+  m_LightProbeOutsideHullStrategy: 0
+  m_CameraRelativeLightCulling: 0
+  m_CameraRelativeShadowCulling: 0

@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1032793159, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name: SlideInData
+  m_EditorClassIdentifier:
+  _slideInPrefabs:
+  - {fileID: 114044625135789424, guid: 66c1214c0a3039848a0fe7bdc933a470, type: 2}
+  - {fileID: 114977153420339851, guid: 5ae0c4ccb2752f640918ade32c66ce77, type: 2}
+  - {fileID: 114884547391421755, guid: 7baf94d2a039e8e449e0556cbee07345, type: 2}
+  - {fileID: 114099118695303065, guid: 2086821d5ec9aad4397a993cf072e8a8, type: 2}
+  - {fileID: 114709867586078768, guid: 6a367346efffbf4468c7c1a8f8c63eca, type: 2}
+  - {fileID: 114589667821646929, guid: 833023482b873e34592170e06dd3a7bd, type: 2}
+  - {fileID: 114709867586078768, guid: 58dd2c1c1e156d848aab1fec27c4a8f9, type: 2}
+  - {fileID: 114044625135789424, guid: 4e8fd23f7dc539049a4d306e91f07ca4, type: 2}
+  - {fileID: 114044625135789424, guid: 5b04f9a465cfa924e8326d689726190c, type: 2}
+  - {fileID: 114044625135789424, guid: e7d73d304e12aca43a57993cf863a2f8, type: 2}
+  - {fileID: 114099118695303065, guid: 21396b86d99aabe4580d9ff636c4cde6, type: 2}
+  - {fileID: 114709867586078768, guid: f1ed92801d1492d478dea985a70b084b, type: 2}
+  - {fileID: 114025901758691103, guid: 5e3ee285d394c3144b33935c94e8c37a, type: 2}
+  - {fileID: 114587765826080250, guid: 978d76d7a928a3542a00c908041f0cfb, type: 2}
+  - {fileID: 114044625135789424, guid: e7890e257fe9b8344ab16df836d8f2ca, type: 2}
+  - {fileID: 114099118695303065, guid: 28864850607b0d94d91078c7c8634bb6, type: 2}
+  - {fileID: 114587765826080250, guid: a939015653b2530439841dd77ea41596, type: 2}
+  - {fileID: 114709867586078768, guid: 1f0c7f1f166b160468b7c7cdaaafecc9, type: 2}
+  - {fileID: 114589667821646929, guid: 31372a99e6eb2ea45a8a5c2d2df855b0, type: 2}
+  - {fileID: 114884547391421755, guid: b2af9b29c3484f84d914ce086a30fd40, type: 2}
+  _slideInSound:
+    Clip: {fileID: 8300000, guid: 26b97c5b7d741cc48b3d69682fedbc60, type: 2}
+    minPitch: 1
+    maxPitch: 1
+    minVolume: 0.6
+    maxVolume: 0.6
+    Rollof: 1
+  _slideInFanfare:
+    Clip: {fileID: 8300000, guid: bacaf4098da50aa4499a32094b1d4a94, type: 2}
+    minPitch: 1
+    maxPitch: 1
+    minVolume: 0.4
+    maxVolume: 0.4
+    Rollof: 1

@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  m_Layer: 0
+  m_Name: route_section_group_default_easy
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -367332158, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _routeSections:
+  - _name: route_section_default_b-s-b
+    Weight: 10
+    Prefab: {fileID: 114724804207875695, guid: b2e8f1642c13470448ac4ccf30811a4e, type: 2}
+  - _name: route_section_default_choice
+    Weight: 10
+    Prefab: {fileID: 114724804207875695, guid: 657ee9cc44798534e8bbf4272fa147bb, type: 2}
+  - _name: route_section_default_s-b-s-b
+    Weight: 10
+    Prefab: {fileID: 114724804207875695, guid: 5ba56cf31d6c70d4b8fe53974db44dd6, type: 2}
+  - _name: route_section_default_s-s
+    Weight: 10
+    Prefab: {fileID: 114724804207875695, guid: 7705828a4a892a04b839b09c35eeb1b8, type: 2}
+  - _name: route_section_default_s-s-s-s
+    Weight: 10
+    Prefab: {fileID: 114724804207875695, guid: 9da89d139aa09cf43861136c26a282b8, type: 2}
+  - _name: route_section_default_train_tops_1
+    Weight: 10
+    Prefab: {fileID: 114724804207875695, guid: c85cdd40f96cfd849a45e77f8372f47c, type: 2}
+  - _name: route_section_default_train_tops_2
+    Weight: 10
+    Prefab: {fileID: 114724804207875695, guid: 02a6c653c8c3de8458649d22879aab88, type: 2}
+  - _name: route_section_default_tunnel_notrain
+    Weight: 10
+    Prefab: {fileID: 114724804207875695, guid: 16d8e4df2ff177b4aaf8b804ce1f2c24, type: 2}
